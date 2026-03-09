@@ -1,5 +1,8 @@
 cmake_minimum_required(VERSION 3.13 FATAL_ERROR)
-project( SimpleCalculator )
+project( SimpleSort )
+
+# This is a very small example project that builds a program called
+# "main".  The source files live in src/ and the headers are in inc/.
 
 set( CMAKE_CXX_STANDARD 17 )
 set( CMAKE_CXX_EXTENSIONS OFF )
